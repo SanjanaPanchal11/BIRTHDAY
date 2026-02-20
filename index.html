@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Prajakta 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="music">
+    <source src="Haijunoon.mp3" type="audio/mpeg">
+</audio>
+
+
+
+
+
+  <div class="container">
+    <button class="music-btn" onclick="toggleMusic()">🎵 Play Music</button>
+
+    <h1>Happy Birthday, Prajakta Didiiii 💕</h1>
+
+    <div class="gallery">
+      <img src="p1.jpeg" alt="">
+      <img src="p2.jpeg" alt="">
+      <img src="p3.jpeg" alt="">
+    </div>
+
+    <div id="popup" onclick="closeImage()">
+  <img id="popup-img">
+</div>
+
+    <p class="message">
+      Thank you for being such an amazing part of our life.
+      <br>
+      We are so lucky to have you in our life💕.
+      <br>
+      May this year bring you endless happiness ✨ 
+      <br>
+    </p>
+
+    <p class="signature">— With lots of love Sanjana & Sakshi💫</p>
+  </div>
+
+  <script>
+    function playMusic() {
+      document.getElementById("music").play();
+    }
+
+     function openImage(src) {
+    document.getElementById("popup").style.display = "flex";
+    document.getElementById("popup-img").src = src;
+  }
+
+  function closeImage() {
+    document.getElementById("popup").style.display = "none";
+  }
+let playing = false;
+  function toggleMusic() {
+    const music = document.getElementById("music");
+    const btn = document.querySelector(".music-btn");
+
+    if (!playing) {
+      music.play();
+      btn.innerHTML = "⏸ Pause Ik Junoon";
+      playing = true;
+    } else {
+      music.pause();
+      btn.innerHTML = "🎵 Play Ik Junoon";
+      playing = false;
+    }
+  }
+  
+  
+  </script>
+
+
+</body>
+</html>
